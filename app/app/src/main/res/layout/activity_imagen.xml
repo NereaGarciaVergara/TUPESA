@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- H3: COPIADO DEL LABORATORIO UT4.1 (activity_main.xml) Y ADAPTADO A TUPESA -->
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android" android:layout_width="match_parent" android:layout_height="match_parent" android:fillViewport="true" android:fitsSystemWindows="true">
+    <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="vertical" android:padding="20dp">
+        <TextView android:id="@+id/titulo" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="Foto de la parada" android:textSize="24sp" android:textStyle="bold"/>
+        <TextView android:id="@+id/estado" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="Elige una foto de la parada o pulsa Imagen de ejemplo." android:textSize="16sp" android:padding="6dp" android:accessibilityLiveRegion="polite"/>
+        <Button android:id="@+id/ejemplo" android:layout_width="match_parent" android:layout_height="wrap_content" android:minHeight="48dp" android:text="1. Imagen de ejemplo"/>
+        <Button android:id="@+id/elegir" android:layout_width="match_parent" android:layout_height="wrap_content" android:minHeight="48dp" android:text="Elegir foto de la parada"/>
+        <Button android:id="@+id/camara" android:layout_width="match_parent" android:layout_height="wrap_content" android:minHeight="48dp" android:text="Capturar miniatura con cámara"/>
+        <Button android:id="@+id/fallo" android:layout_width="match_parent" android:layout_height="wrap_content" android:minHeight="48dp" android:text="Probar imagen no válida"/>
+        <ImageView android:id="@+id/imagen" android:layout_width="match_parent" android:layout_height="220dp" android:scaleType="fitCenter" android:contentDescription="Vista previa de la foto de la parada"/>
+        <TextView android:id="@+id/datos" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="Sin imagen" android:textSize="16sp" android:padding="6dp" android:accessibilityLiveRegion="polite"/>
+        <Button android:id="@+id/reducir" android:layout_width="match_parent" android:layout_height="wrap_content" android:minHeight="48dp" android:text="2. Reducir a 400 px"/>
+        <Button android:id="@+id/gris" android:layout_width="match_parent" android:layout_height="wrap_content" android:minHeight="48dp" android:text="3. Escala de grises"/>
+        <Button android:id="@+id/restaurar" android:layout_width="match_parent" android:layout_height="wrap_content" android:minHeight="48dp" android:text="Restaurar original"/>
+        <Button android:id="@+id/png" android:layout_width="match_parent" android:layout_height="wrap_content" android:minHeight="48dp" android:text="4. Guardar PNG"/>
+        <Button android:id="@+id/jpg" android:layout_width="match_parent" android:layout_height="wrap_content" android:minHeight="48dp" android:text="5. Guardar JPEG"/>
+        <Button android:id="@+id/volver" android:layout_width="match_parent" android:layout_height="wrap_content" android:minHeight="48dp" android:text="Volver al detalle"/>
+    </LinearLayout></ScrollView>

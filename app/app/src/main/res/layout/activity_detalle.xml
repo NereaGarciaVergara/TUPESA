@@ -1,0 +1,109 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- PANTALLA DE DETALLE MUESTRA CODIGO Y LINEA-->
+<!-- H3: AHORA VA DENTRO DE UN SCROLLVIEW PORQUE CON LA FOTO NO CABE AL GIRAR -->
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:fitsSystemWindows="true">
+
+    <LinearLayout
+        android:id="@+id/main"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:layout_margin="16dp">
+
+        <!-- TITULO -->
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="@string/titulo_detalle"
+            android:textSize="24sp"
+            android:textStyle="bold"
+            android:layout_marginBottom="24dp"/>
+
+        <!-- ETIQUETA -->
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="@string/etiqueta_codigo"
+            android:textStyle="bold"/>
+
+        <!-- VALOR DEL CODIGO -->
+        <TextView
+            android:id="@+id/tvCodigo"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:textSize="20sp"
+            android:layout_marginBottom="16dp"/>
+
+        <!-- VALOR DE RECORRIDO -->
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="@string/etiqueta_recorrido"
+            android:textStyle="bold"/>
+
+        <TextView
+            android:id="@+id/tvRecorrido"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:textSize="20sp"
+            android:layout_marginBottom="16dp"/>
+
+        <!-- H3: FOTO DE LA PARADA (LA QUE SE PROCESA EN ImagenActivity) -->
+        <ImageView
+            android:id="@+id/ivFoto"
+            android:layout_width="match_parent"
+            android:layout_height="200dp"
+            android:scaleType="fitCenter"
+            android:contentDescription="@string/desc_foto_parada"
+            android:visibility="gone"/>
+
+        <!-- H3: TEXTO SI LA LINEA NO TIENE FOTO -->
+        <TextView
+            android:id="@+id/tvSinFoto"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="@string/sin_foto"
+            android:layout_marginBottom="16dp"/>
+
+        <!-- H3: BOTON FOTO DE LA PARADA -->
+        <Button
+            android:id="@+id/btnFoto"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="@string/btn_foto_parada"/>
+
+        <!-- H3: BOTON AVISOS DE AUDIO Y VIDEO -->
+        <Button
+            android:id="@+id/btnAvisos"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="@string/btn_avisos"
+            android:layout_marginBottom="16dp"/>
+
+        <!-- BOTON EDITAR -->
+        <Button
+            android:id="@+id/btnEditar"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="@string/btn_editar"/>
+
+        <!-- BOTON BORRAR -->
+        <Button
+            android:id="@+id/btnBorrar"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="@string/btn_borrar"/>
+
+        <!-- BOTON PARA VOLVER -->
+        <Button
+            android:id="@+id/btnVolver"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="@string/btn_volver"/>
+
+    </LinearLayout>
+
+</ScrollView>

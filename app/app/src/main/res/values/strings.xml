@@ -1,0 +1,79 @@
+<resources>
+    <string name="app_name">TUPESA</string>
+    <string name="mensaje_inicial">Bienvenido a TUPESA</string>
+    <string name="accion_boton">Registrar ruta</string>
+    <string name="mensaje_actualizado">¡RUTA REGISTRADA!</string>
+
+    <!-- PARA AÑADIR LAS LISTAS -->
+    <string name="titulo_listado">Líneas de autobús</string>
+    <string name="btn_anadir">Añadir línea</string>
+
+    <!-- DETALLE -->
+    <string name="titulo_detalle">Detalle de la línea</string>
+    <string name="etiqueta_codigo">Código:</string>
+    <string name="etiqueta_recorrido">Recorrido:</string>
+    <string name="btn_volver">Volver</string>
+    <string name="btn_editar">Editar</string>
+    <string name="btn_borrar">Borrar</string>
+    <string name="titulo_confirmar_borrar">¿Borrar la línea?</string>
+    <string name="texto_confirmar_borrar">Se borrará la línea %1$s. No se puede deshacer.</string>
+    <string name="linea_borrada">Línea borrada</string>
+    <!-- H3: MULTIMEDIA EN EL DETALLE -->
+    <string name="btn_foto_parada">📷 Foto de la parada</string>
+    <string name="btn_avisos">🔊 Avisos de audio y vídeo</string>
+    <string name="sin_foto">Esta línea todavía no tiene foto de la parada.</string>
+    <string name="desc_foto_parada">Foto de la parada de la línea, procesada en la app</string>
+
+    <!-- FORMULARIO -->
+    <string name="titulo_formulario">Nueva línea</string>
+    <string name="titulo_editar">Editar línea</string>
+    <string name="linea_guardada">Línea guardada</string>
+    <string name="hint_codigo">Ej: M-111</string>
+    <string name="hint_recorrido">Ej: Sevilla – Bormujos</string>
+    <string name="btn_guardar">Guardar</string>
+    <string name="btn_cancelar">Cancelar</string>
+
+    <!-- ERRORES -->
+    <string name="error_codigo_corto">El código debe tener al menos 2 caracteres</string>
+    <string name="error_recorrido_vacio">El recorrido es obligatorio</string>
+
+    <!-- OPCIONES Y AYUDA -->
+    <string name="btn_opciones">Opciones</string>
+    <string name="menu_ayuda">Ayuda</string>
+    <string name="menu_ordenar_codigo">Ordenar por código</string>
+    <string name="menu_ordenar_recorrido">Ordenar por recorrido</string>
+    <string name="titulo_ayuda">Cómo usar TUPESA</string>
+    <string name="texto_ayuda">• Toca una línea para ver su recorrido.\n\n• Pulsa «Añadir línea» para crear una nueva. El código necesita al menos 2 caracteres y el recorrido es obligatorio.\n\n• En el detalle, pulsa «Volver» para regresar a la lista.</string>
+    <string name="btn_entendido">Entendido</string>
+
+    <!-- BIENVENIDA -->
+    <string name="btn_ver_lineas">Ver líneas</string>
+
+    <!-- CONSORCIO -->
+    <string name="btn_consorcio">Líneas del Consorcio</string>
+    <string name="titulo_consorcio">Líneas del Consorcio</string>
+    <string name="fuente_consorcio">Datos reales: Consorcio de Transportes del Área de Sevilla</string>
+    <string name="hint_buscar">Pueblo o línea (ej: Camas)</string>
+    <string name="btn_buscar">Buscar</string>
+    <string name="btn_reintentar">Reintentar</string>
+    <string name="estado_cargando">Cargando líneas…</string>
+    <string name="estado_vacio">No hay líneas que pasen por «%1$s»</string>
+    <string name="error_sin_conexion">Sin conexión. Activa el wifi o los datos y vuelve a intentarlo.</string>
+    <string name="error_descarga">No se han podido descargar las líneas (%1$s)</string>
+
+    <!-- PARADA MAS CERCANA -->
+    <string name="btn_cerca">Parada más cercana</string>
+    <string name="titulo_cerca">Parada más cercana</string>
+    <string name="texto_cerca">Usa tu ubicación para decirte qué parada de bus tienes más cerca. Tu ubicación no se guarda ni se muestra.</string>
+    <string name="btn_buscar_parada">Buscar mi parada</string>
+    <string name="btn_abrir_ajustes">Abrir ajustes</string>
+    <string name="cerca_buscando">Buscando tu ubicación…</string>
+    <string name="cerca_resultado">Tu parada más cercana es:\n\n%1$s\n\na %2$s</string>
+    <string name="cerca_sin_permiso">Sin permiso de ubicación no puedo buscar tu parada. El resto de la app funciona igual.</string>
+    <string name="cerca_permiso_bloqueado">Has bloqueado el permiso de ubicación. Si quieres usar esta función, actívalo en Ajustes → Permisos → Ubicación.</string>
+    <string name="cerca_ubicacion_apagada">La ubicación del móvil está desactivada. Actívala y vuelve a intentarlo.</string>
+    <string name="cerca_sin_ubicacion">No se ha podido obtener tu ubicación. Inténtalo de nuevo.</string>
+    <string name="titulo_explicacion_permiso">¿Para qué quiero tu ubicación?</string>
+    <string name="texto_explicacion_permiso">Solo para calcular qué parada tienes más cerca. No se guarda, no se envía a internet y no se muestra en pantalla.</string>
+    <string name="btn_continuar">Continuar</string>
+</resources>

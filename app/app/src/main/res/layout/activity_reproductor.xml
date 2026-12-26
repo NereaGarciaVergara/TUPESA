@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- H3: COPIADO DEL LABORATORIO UT4.2 (activity_main.xml) Y ADAPTADO A TUPESA -->
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android" android:layout_width="match_parent" android:layout_height="match_parent" android:fillViewport="true" android:fitsSystemWindows="true">
+    <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="vertical" android:padding="20dp">
+        <TextView android:id="@+id/titulo" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="Avisos de la línea" android:textSize="24sp" android:textStyle="bold"/>
+        <TextView android:id="@+id/estadoAudio" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="Audio: sin cargar" android:textSize="16sp" android:padding="6dp" android:accessibilityLiveRegion="polite"/>
+        <Button android:id="@+id/cargarAudio" android:layout_width="match_parent" android:layout_height="wrap_content" android:minHeight="48dp" android:text="1. Cargar aviso sonoro"/>
+        <Button android:id="@+id/playAudio" android:layout_width="match_parent" android:layout_height="wrap_content" android:minHeight="48dp" android:text="Reproducir aviso"/>
+        <Button android:id="@+id/pausaAudio" android:layout_width="match_parent" android:layout_height="wrap_content" android:minHeight="48dp" android:text="Pausar aviso"/>
+        <Button android:id="@+id/reinicioAudio" android:layout_width="match_parent" android:layout_height="wrap_content" android:minHeight="48dp" android:text="Reiniciar aviso"/>
+        <Button android:id="@+id/errorAudio" android:layout_width="match_parent" android:layout_height="wrap_content" android:minHeight="48dp" android:text="Probar aviso incorrecto"/>
+        <TextView android:id="@+id/estadoVideo" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="Vídeo: sin cargar" android:textSize="16sp" android:padding="6dp" android:accessibilityLiveRegion="polite"/>
+        <VideoView android:id="@+id/video" android:layout_width="match_parent" android:layout_height="220dp" android:contentDescription="Vídeo de demostración de la línea"/>
+        <Button android:id="@+id/cargarVideo" android:layout_width="match_parent" android:layout_height="wrap_content" android:minHeight="48dp" android:text="2. Cargar vídeo de demostración"/>
+        <Button android:id="@+id/playVideo" android:layout_width="match_parent" android:layout_height="wrap_content" android:minHeight="48dp" android:text="Reproducir vídeo"/>
+        <Button android:id="@+id/pausaVideo" android:layout_width="match_parent" android:layout_height="wrap_content" android:minHeight="48dp" android:text="Pausar vídeo"/>
+        <Button android:id="@+id/reinicioVideo" android:layout_width="match_parent" android:layout_height="wrap_content" android:minHeight="48dp" android:text="Reiniciar vídeo"/>
+        <Button android:id="@+id/errorVideo" android:layout_width="match_parent" android:layout_height="wrap_content" android:minHeight="48dp" android:text="Probar vídeo incorrecto"/>
+        <TextView android:id="@+id/registro" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="Eventos: pulsa Cargar aviso sonoro." android:textSize="16sp" android:padding="6dp" android:accessibilityLiveRegion="polite"/>
+        <Button android:id="@+id/volver" android:layout_width="match_parent" android:layout_height="wrap_content" android:minHeight="48dp" android:text="Volver al detalle"/>
+    </LinearLayout></ScrollView>
